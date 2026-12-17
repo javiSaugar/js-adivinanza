@@ -1,0 +1,13 @@
+#contenedor {
+    background-color: red;
+    width: 30%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 5%;
+    position: relative;
+    align-items: center;
+}
+
+div {
+    text-align: center;
+}

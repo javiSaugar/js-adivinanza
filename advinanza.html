@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/adivinanza.js" refer></script>
+    <link rel="stylesheet" href="./css/adivinanza.css">
+    <title>Adivinanza</title>
+</head>
+
+<body>
+    <div id="contenedor">
+        <h1>Adivinanza</h1>
+        <h2>Oro parace plata no es:</h2>
+        <div>
+            <input type="text" id="solucion">
+            <input type="button" value="probar" id="prueba" onclick="controladorErrores()">
+            <input type="button" id="repetir" value="Volver a intentar" onclick="reiniciarJuego()" disabled>
+        </div>
+        <p id="final">Bienvenido a las Advinanzas</p>
+    </div>
+</body>
+
+</html>
